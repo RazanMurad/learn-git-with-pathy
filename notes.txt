@@ -1,0 +1,8 @@
+What I learned:
+
+- Creating and switching branches
+- Making commits
+- Pushing branches
+- Creating and merging Pull Requests
+- Updating local repository
+- Cloning projects
